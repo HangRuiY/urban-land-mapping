@@ -1,0 +1,29 @@
+# 已单独上传网盘的数据和大型预测影像
+/data/
+/results/prediction_tif/
+
+# Python 环境和缓存
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+
+# 编辑器配置
+.vscode/
+.idea/
+
+# 私密配置
+.env
+.env.*
+!.env.example
+
+# 根目录中的备份压缩包
+/*.zip
+/*.7z
+/*.rar
+
+# 系统临时文件
+Thumbs.db
+.DS_Store
